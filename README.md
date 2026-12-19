@@ -1,6 +1,10 @@
-![Spyder Roof](./cover.svg)
+[![Remove 918 Spyder Roof Fade](./cover.svg)](https://gamebanana.com/mods/743445)
 
-# 移除车顶黑屏 · Spyder Roof
+# [Remove 918 Spyder Roof Fade](https://gamebanana.com/mods/743445)
+
+[acan](https://gamebanana.com/members/6058547) · [全部作品 / All mods](https://github.com/Acanddd/NTE-Mods)
+
+[![Remove 918 Spyder Roof Fade](https://images.gamebanana.com/img/ss/mods/6b00e5ab5c55d.jpg)](https://gamebanana.com/mods/743445)
 
 保时捷 918 Spyder 开合顶棚时，画面不再淡出。  
 Keep the 918 Spyder in view while its roof opens or closes.
@@ -9,7 +13,7 @@ Keep the 918 Spyder in view while its roof opens or closes.
 
 | 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
-| [GameBanana ↗](https://gamebanana.com/dl/1941540) | 1.2 | `spyderroof_cn16.zip` |
+| [GameBanana ↗](https://gamebanana.com/mods/743445) | 1.2 | `spyderroof_cn16.zip` |
 | [GitHub ↗](https://github.com/Acanddd/918-Spyder-Roof/releases/download/v1.2/SpyderRoof_CN16_1.2.zip) | 1.2 | `SpyderRoof_CN16_1.2.zip` |
 
 [发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/918-Spyder-Roof/releases/tag/v1.2)
@@ -36,6 +40,6 @@ Include your region, game version, ZIP name and steps to reproduce.
 ---
 
 **[全部作品 / All NTE Mods ↗](https://github.com/Acanddd/NTE-Mods)**  
-[Ride Together](https://github.com/Acanddd/RideTogether) · [Draco](https://github.com/Acanddd/Draco-AllCharacters-Ride) · [Taycan Elyms](https://github.com/Acanddd/Taycan-Elyms) · [Tinsley as Linko](https://github.com/Acanddd/Tinsley-As-Linko)
+[Ride Together | 载具同乘](https://gamebanana.com/mods/740639) · [Draco All Characters Ride](https://gamebanana.com/mods/737767) · [Taycan Elyms Livery | 曳尔沐涂装](https://gamebanana.com/mods/737088) · [Tinsley As Linko | 汀思黎替换灵可](https://gamebanana.com/mods/757419)
 
 <sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
