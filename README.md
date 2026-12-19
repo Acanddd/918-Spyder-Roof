@@ -1,25 +1,25 @@
-[![Remove 918 Spyder Roof Fade](./cover.svg)](https://gamebanana.com/mods/743445)
+[![Remove 918 Spyder Roof Fade](./acan-skyline.svg)](https://gamebanana.com/mods/743445)
 
-# [Remove 918 Spyder Roof Fade](https://gamebanana.com/mods/743445)
+## [Remove 918 Spyder Roof Fade](https://gamebanana.com/mods/743445)
 
-[acan](https://gamebanana.com/members/6058547) · [全部作品 / All mods](https://github.com/Acanddd/NTE-Mods)
+**[↓ 下载 / Download · 1.2](https://github.com/Acanddd/918-Spyder-Roof/releases/download/v1.2/SpyderRoof_CN16_1.2.zip)**　 ·　[GameBanana](https://gamebanana.com/mods/743445)　 ·　[发行说明 / Release notes](https://github.com/Acanddd/918-Spyder-Roof/releases/tag/v1.2)
 
 [![Remove 918 Spyder Roof Fade](https://images.gamebanana.com/img/ss/mods/6b00e5ab5c55d.jpg)](https://gamebanana.com/mods/743445)
 
 保时捷 918 Spyder 开合顶棚时，画面不再淡出。  
 Keep the 918 Spyder in view while its roof opens or closes.
 
-## 下载 / Downloads
+<details>
+<summary>文件名与校验 / Files and checksums</summary>
 
-| 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
+| 平台 / Platform | 版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
 | [GameBanana ↗](https://gamebanana.com/mods/743445) | 1.2 | `spyderroof_cn16.zip` |
 | [GitHub ↗](https://github.com/Acanddd/918-Spyder-Roof/releases/download/v1.2/SpyderRoof_CN16_1.2.zip) | 1.2 | `SpyderRoof_CN16_1.2.zip` |
 
-[发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/918-Spyder-Roof/releases/tag/v1.2)
+[SHA-256](https://github.com/Acanddd/918-Spyder-Roof/releases/download/v1.2/SHA256SUMS.txt) · [acan](https://gamebanana.com/members/6058547)
 
-按文件名选择附件。页面版本号可能与包名不同。  
-Match the filename above when the page version differs.
+</details>
 
 ## 安装 / Installation
 
